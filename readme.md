@@ -1,4 +1,4 @@
-# vue3-vite-vant-template
+# vue3-vite-element-plus-template
 
 ## 快速启动 | Quick Start
 

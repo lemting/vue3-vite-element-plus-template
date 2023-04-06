@@ -9,5 +9,5 @@
  * chore：构建过程或辅助工具的变动
  */
 module.exports = {
-  extends: ['@commitlint/config-conventional']
+  // extends: ['@commitlint/config-conventional']
 }

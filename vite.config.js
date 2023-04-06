@@ -6,6 +6,7 @@ import Components from 'unplugin-vue-components/vite'
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers'
 
 export default defineConfig({
+  base: './',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
@@ -17,20 +18,22 @@ export default defineConfig({
   plugins: [
     vue(),
     AutoImport({
-      resolvers: [ElementPlusResolver()],
+      resolvers: [ElementPlusResolver()]
     }),
     Components({
-      resolvers: [ElementPlusResolver()],
-    }),
+      resolvers: [ElementPlusResolver()]
+    })
   ],
-  // Vite自身已经集成PostCSS，无需再次安装。另外也无需单独创建PostCSS配置文件，已集成到vite.config.js的css选项中
-  css: {
-  },
   server: {
     proxy: {
       '/v1': {
         target: 'http://localhost:8001'
       }
     }
+  },
+  build: {
+    target: ['es2020', 'chrome58', 'edge58', 'firefox57', 'node12', 'safari11'],
+    // 小文件不转为base64
+    assetsInlineLimit: 0
   }
 })

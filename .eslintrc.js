@@ -10,11 +10,7 @@ module.exports = {
     node: true,
     es6: true
   },
-  extends: [
-    'plugin:vue/vue3-essential',
-    'eslint:recommended',
-    'plugin:prettier/recommended'
-  ],
+  extends: ['plugin:vue/vue3-essential', 'eslint:recommended', 'plugin:prettier/recommended'],
   plugins: [
     // 检查html文件中的js代码
     'html'

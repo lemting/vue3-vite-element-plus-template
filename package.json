@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 5173",
     "build": "vite build",
     "serve": "vite preview",
     "lint": "eslint --ext .vue,.js,.html ./",
@@ -19,11 +19,11 @@
     "element-plus": "^2.3.0",
     "vue": "^3.2.47",
     "vue-router": "^4.0.11",
-    "vuex": "^4.0.2"
+    "vuex": "^4.0.2",
+    "lodash": "^4.17.21"
   },
   "devDependencies": {
-    "@commitlint/cli": "^13.1.0",
-    "@commitlint/config-conventional": "^13.1.0",
+    "@element-plus/icons-vue": "^2.1.0",
     "@vitejs/plugin-vue": "^4.0.0",
     "babel-eslint": "^10.1.0",
     "eslint": "^7.32.0",
@@ -31,7 +31,6 @@
     "eslint-plugin-html": "^6.2.0",
     "eslint-plugin-prettier": "^4.0.0",
     "eslint-plugin-vue": "^7.17.0",
-    "husky": "^7.0.2",
     "less": "^4.1.1",
     "less-loader": "^10.0.1",
     "prettier": "^2.3.2",
