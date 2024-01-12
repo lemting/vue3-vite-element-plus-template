@@ -4,12 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "vite --host 5173",
+    "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "vite build",
     "serve": "vite preview",
     "lint": "eslint --ext .vue,.js,.html ./",
-    "lint:fix": "eslint --fix --ext .vue,.js,.html ./",
-    "prepare": "husky install"
+    "lint:fix": "eslint --fix --ext .vue,.js,.html ./"
   },
   "keywords": [],
   "author": "",
@@ -20,7 +19,8 @@
     "vue": "^3.2.47",
     "vue-router": "^4.0.11",
     "vuex": "^4.0.2",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.21",
+    "qs": "^6.10.3"
   },
   "devDependencies": {
     "@element-plus/icons-vue": "^2.1.0",
